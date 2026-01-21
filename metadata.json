@@ -1,0 +1,5 @@
+{
+  "name": "SecureCaller Pro Web",
+  "description": "A privacy-first web portal for SecureCaller Pro. Analyze media for deepfakes, audit call logs, and manage cybersecurity settings using Gemini AI.",
+  "requestFramePermissions": []
+}
